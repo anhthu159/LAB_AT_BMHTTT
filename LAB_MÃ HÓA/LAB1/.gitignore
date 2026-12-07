@@ -1,0 +1,62 @@
+# Công cụ cục bộ, bộ cài và đầu ra build
+/.lab1-tools/
+/netbeans/
+target/
+cache/
+.cache/
+nbproject/private/
+*.class
+*.jar
+*.msi
+*.exe
+*.iso
+*.zip
+!/LAB1_Nop.zip
+*.7z
+*.rar
+
+# Tệp tạm, cấu hình cục bộ và thông tin xác thực
+~$*
+*.tmp
+*.temp
+*.bak
+*.log
+*.swp
+.env
+.env.*
+*.local.properties
+settings.xml
+credentials*
+secrets*
+password*
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+id_rsa*
+id_ed25519*
+*.rdp
+*.udl
+
+# Video và bản ghi màn hình
+*.mp4
+*.m4v
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wmv
+*.mpg
+*.mpeg
+*.mts
+*.m2ts
+*.ts
+
+# Tài liệu nội bộ và bản gốc giữ trên máy
+/LAB1_HuongDan.pdf
+/LAB1.docx
+/LAB1_1150080159-Nguyễn Thị Anh Thư.docx
+/caesar_ciphertext.txt
+/04_HINH_ANH/38_SQL_Server_Tao_CSDL.jpg
+/04_HINH_ANH/65_SSMS_Kiem_Tra_Lich_Su.jpg
