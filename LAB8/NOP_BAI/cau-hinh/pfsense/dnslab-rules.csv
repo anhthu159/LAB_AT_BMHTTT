@@ -1,0 +1,6 @@
+Order,Action,Interface,IP version,Source,Destination,Protocol,Destination port,Log,Condition
+1,Pass,DNSLAB,IPv4,10.9.0.10,172.16.6.20,TCP/UDP,53,no,Enable only if APP-TEST is confirmed and in service
+2,Pass,DNSLAB,IPv4,DNSLAB net,172.16.6.10,TCP,80,no,Enable only if DMZ-WEB is confirmed and in service
+3,Block,DNSLAB,IPv4,DNSLAB net,10.6.0.0/24,any,any,yes,LAN-DOMAIN
+4,Block,DNSLAB,IPv4,DNSLAB net,192.168.56.0/24,any,any,yes,MGMT
+5,Block,DNSLAB,IPv4+IPv6,any,any,any,any,yes,Default deny for traffic entering from DNSLAB

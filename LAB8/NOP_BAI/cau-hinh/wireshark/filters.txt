@@ -1,0 +1,10 @@
+# BPF capture filter on the DNS-LAB NIC of the Victim or DNS-SERVER
+port 53 and (host 10.9.0.10 or host 172.16.6.20)
+
+# Wireshark display filters (use one line at a time)
+dns && ip.addr == 10.9.0.100 && ip.addr == 10.9.0.10
+dns && ip.addr == 10.9.0.10 && ip.addr == 172.16.6.20
+dns.qry.name == "www.lab9.test"
+dns.qry.name == "www.external.lab9.test"
+dns.qry.name == "100.0.9.10.in-addr.arpa"
+dns && tcp.port == 53

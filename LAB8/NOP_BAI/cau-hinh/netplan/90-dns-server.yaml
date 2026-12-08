@@ -1,0 +1,14 @@
+network:
+  version: 2
+  ethernets:
+    DNSLAB_IF:
+      dhcp4: false
+      dhcp6: false
+      accept-ra: false
+      link-local: []
+      addresses: [10.9.0.10/24]
+      routes:
+        - to: default
+          via: 10.9.0.1
+      nameservers:
+        addresses: [127.0.0.1]

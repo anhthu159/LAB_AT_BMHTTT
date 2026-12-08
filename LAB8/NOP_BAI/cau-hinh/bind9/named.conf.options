@@ -1,0 +1,19 @@
+acl dns_lab_clients {
+    127.0.0.1;
+    10.9.0.0/24;
+};
+
+options {
+    directory "/var/cache/bind";
+    listen-on { 127.0.0.1; 10.9.0.10; };
+    listen-on-v6 { none; };
+    recursion yes;
+    allow-query { dns_lab_clients; };
+    allow-recursion { dns_lab_clients; };
+    allow-query-cache { dns_lab_clients; };
+    allow-transfer { none; };
+    dnssec-validation auto;
+    send-cookie yes;
+    answer-cookie yes;
+    minimal-responses yes;
+};

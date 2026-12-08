@@ -1,0 +1,9 @@
+$TTL 300
+@       IN SOA ns.lab9.test. admin.lab9.test. (
+            2026120801 300 120 3600 60 )
+@       IN NS  ns.lab9.test.
+ns      IN A   10.9.0.10
+victim  IN A   10.9.0.100
+kali    IN A   10.9.0.200
+www     IN A   172.16.6.10
+portal  IN A   172.16.6.10
